@@ -91,6 +91,25 @@ summary:hover .name{color:var(--accent)}
 
   <details name="projects">
     <summary>
+      <span class="name">Hotel Booking API</span>
+      <span class="route"><b class="m">POST</b> /api/v1/payments/checkout &nbsp;Hotel booking with online deposit</span>
+    </summary>
+    <div class="body">
+      <p>The backend for a hotel website. Guests search rooms by date, book with a card deposit paid online through Kashier, and pay the rest at the hotel. Staff get a dashboard for arrivals, revenue and occupancy.</p>
+      <ul>
+        <li>Date-overlap prevention, with a temporary room hold while the deposit is pending and automatic expiry of unpaid bookings</li>
+        <li>Kashier redirect and webhook, both signature-verified and idempotent</li>
+        <li>Non-refundable deposit policy that the guest must explicitly confirm</li>
+        <li>Reviews only after a completed stay, one per booking, with automatic rating averages</li>
+        <li>JWT roles (guest, staff, admin), password reset by email, Cloudinary room images, GitHub Actions CI</li>
+      </ul>
+      <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Kashier</li><li>JWT</li></ul>
+      <a href="https://github.com/22moatya/hotel-booking-api">View on GitHub</a>
+    </div>
+  </details>
+
+  <details name="projects">
+    <summary>
       <span class="name">Northline Market</span>
       <span class="route"><b class="m">POST</b> /api/orders &nbsp;E-commerce storefront</span>
     </summary>
